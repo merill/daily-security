@@ -207,6 +207,28 @@
         "outputTokens": 376,
         "costUsd": 0.000647
       }
+    },
+    "2026-12-03": {
+      "headline": "Six identity-security practices are now framed around exposure, readiness, and licensing",
+      "overview": "The Secure Identity To Get Ready For AI article was substantially rewritten. Its guidance now presents six identity-security practices as complementary and says implementation should reflect exposure, dependencies, readiness, licensing, and supported scenarios. The article’s metadata and authorship were also updated.",
+      "adminImpact": "Administrators planning phishing-resistant authentication, privilege reduction, access policies, and identity-risk controls should consult the revised guidance when assessing applicable practices and implementation conditions.",
+      "keyChanges": [
+        {
+          "title": "Identity guidance adopts complementary, readiness-based implementation criteria",
+          "detail": "The article’s guidance was rewritten to frame six identity-security practices as complementary, with implementation based on exposure, dependencies, readiness, licensing, and supported scenarios. Metadata and authorship were updated as well.",
+          "product": "Secure Future Initiative",
+          "sourceId": "doc-2026-12-03-secure-identity-to-get-ready-for-ai-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-03T10:22:22.852Z",
+      "usage": {
+        "inputTokens": 1038,
+        "outputTokens": 664,
+        "costUsd": 0.001004
+      }
     }
   },
   "weeks": {
@@ -357,6 +379,28 @@
         "outputTokens": 414,
         "costUsd": 0.000661
       }
+    },
+    "2026-11-30": {
+      "headline": "Six identity-security practices are framed as complementary for AI readiness",
+      "overview": "The Secure Future Initiative revised its identity guidance to present six security practices as complementary and to tie implementation to exposure, dependencies, readiness, licensing, and supported scenarios. The article’s metadata and authorship were also updated.",
+      "adminImpact": "Administrators should consult the revised guidance when planning phishing-resistant authentication, privilege reduction, access policies, and identity-risk controls, using the stated implementation factors to assess applicable scenarios.",
+      "keyChanges": [
+        {
+          "title": "Secure identity guidance reframed around six complementary practices",
+          "detail": "The rewritten article positions six identity-security practices as complementary and says implementation should be based on exposure, dependencies, readiness, licensing, and supported scenarios. Metadata and authorship were also updated.",
+          "product": "Secure Future Initiative",
+          "sourceId": "doc-2026-12-03-secure-identity-to-get-ready-for-ai-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-03T10:22:22.852Z",
+      "usage": {
+        "inputTokens": 849,
+        "outputTokens": 551,
+        "costUsd": 0.000831
+      }
     }
   },
   "months": {
@@ -405,10 +449,32 @@
         "outputTokens": 2768,
         "costUsd": 0.004654
       }
+    },
+    "2026-12": {
+      "headline": "Six complementary identity practices shape updated AI-readiness guidance",
+      "overview": "The Secure Future Initiative revised its AI-and-agents identity guidance to present six identity-security practices as complementary. Implementation planning is now framed around exposure, dependencies, readiness, licensing, and supported scenarios; the article’s metadata and authorship were also updated.",
+      "adminImpact": "Administrators should use the revised guidance when planning phishing-resistant authentication, privilege reduction, access policies, and identity-risk controls, assessing the stated implementation factors for applicable scenarios.",
+      "keyChanges": [
+        {
+          "title": "Identity guidance reframes six practices as complementary",
+          "detail": "The updated guidance presents six identity-security practices as complementary and ties implementation to exposure, dependencies, readiness, licensing, and supported scenarios. Metadata and authorship were also revised.",
+          "product": "Secure Future Initiative",
+          "sourceId": "doc-2026-12-03-secure-identity-to-get-ready-for-ai-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-03T10:22:22.852Z",
+      "usage": {
+        "inputTokens": 955,
+        "outputTokens": 710,
+        "costUsd": 0.001043
+      }
     }
   },
   "version": 3,
-  "generatedAt": "2026-11-26T11:06:45.126Z",
+  "generatedAt": "2026-12-03T10:22:22.852Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -455,18 +521,24 @@
       "outputTokens": 3558,
       "requests": 3,
       "costUsd": 0.005962
+    },
+    "2026-12-03": {
+      "inputTokens": 2842,
+      "outputTokens": 1925,
+      "requests": 3,
+      "costUsd": 0.002878
     }
   },
   "lastRun": {
-    "inputTokens": 8463,
-    "outputTokens": 3558,
+    "inputTokens": 2842,
+    "outputTokens": 1925,
     "requests": 3,
-    "costUsd": 0.005962
+    "costUsd": 0.002878
   },
   "totalUsage": {
-    "inputTokens": 74021,
-    "outputTokens": 44644,
-    "requests": 24,
-    "costUsd": 0.068378
+    "inputTokens": 76863,
+    "outputTokens": 46569,
+    "requests": 27,
+    "costUsd": 0.071256
   }
 }
