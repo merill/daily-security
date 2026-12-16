@@ -209,18 +209,45 @@
       }
     }
   ],
-  "modifiedFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "security-docs/zero-trust/assessment/get-started.md",
+      "status": "modified",
+      "additions": 46,
+      "deletions": 10,
+      "changes": 56,
+      "patch": "diff --git a/security-docs/zero-trust/assessment/get-started.md b/security-docs/zero-trust/assessment/get-started.md\nindex 8c34596..5238578 100644\n--- a/security-docs/zero-trust/assessment/get-started.md\n+++ b/security-docs/zero-trust/assessment/get-started.md\n@@ -9,12 +9,12 @@ page_type: conceptual\n breadcrumb_path: /security/breadcrumb/toc.json\n feedback_system: Standard\n feedback_help_link_type: ''\n-ms.author: jayrusso\n-author: HULKsmashGithub\n+ms.author: anstayk\n+author: astaykov\n ms.service: security\n ms.subservice: zero-trust\n ms.topic: how-to\n-ms.date: 2026-11-11T00:00:00Z\n+ms.date: 2026-12-16T00:00:00Z\n ms.reviewer: joflore\n ms.custom: sfi-ga-nochange, msecd-doc-authoring-1032\n ai-usage: ai-assisted\n@@ -45,9 +45,9 @@ These instructions describe the development source. Published packages can have\n ## Prerequisites\r\n \r\n - Access to the tenant and services you want to assess, including the [permissions and roles](permissions). Initial consent and runtime access are separate requirements.\r\n-- PowerShell 7.6 or later for the current development dependency set. The pinned ExchangeOnlineManagement 3.10.1 uses .NET 10 and requires PowerShell 7.6+. Older packages can differ. See [Exchange module prerequisites](/en-us/powershell/exchange/exchange-online-powershell-v2?view=exchange-ps) and [Install PowerShell on Windows](/en-us/powershell/scripting/install/installing-powershell-on-windows). Windows PowerShell 5.1 isn't the assessment host.\r\n+- PowerShell 7.6 or later for the current development dependency set. The pinned ExchangeOnlineManagement 3.10.1 uses .NET 10 and requires PowerShell 7.6+. Older packages can differ. See [Exchange module prerequisites](/en-us/powershell/exchange/exchange-online-powershell-v2) and [Install PowerShell on Windows](/en-us/powershell/scripting/install/installing-powershell-on-windows). Windows PowerShell 5.1 isn't the assessment host.\r\n - Windows for full service coverage. SharePoint Online and Azure Information Protection (AIP) use Windows PowerShell compatibility sessions. On other platforms, these services are unavailable and their related tests are skipped.\r\n-- The [Microsoft Visual C++ Redistributable (x64)](/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version) for the native DuckDB dependency on Windows.\r\n+- The [Microsoft Visual C++ Redistributable (x64)](/en-us/cpp/windows/latest-supported-vc-redist#latest-microsoft-visual-c-redistributable-version) for the native DuckDB dependency on Windows.\r\n - A clean PowerShell process, preferably on a dedicated Windows virtual machine (VM), before importing other modules.\r\n - Applicable service subscriptions and licenses. Missing services, licenses, or data access can produce skipped checks, not evidence that the tenant meets a recommendation.\r\n - A protected output directory with sufficient disk space. Use a new directory for each fresh assessment.\r\n@@ -66,22 +66,48 @@ The telemetry event's only tenant-specific custom property is the tenant ID. It\n Install a published package in a clean process so that unrelated modules don't load conflicting assemblies first.\r\n \r\n 1. Open a fresh PowerShell 7 process, preferably with `pwsh -NoProfile`.\r\n-2. Install the stable assessment package for your user:\r\n+2. Check that the PowerShell Gallery is registered:\r\n \r\n     ```powershell\r\n-    Install-PSResource -Name ZeroTrustAssessment -Scope CurrentUser\r\n+    Get-PSResourceRepository -Name PSGallery\r\n     ```\r\n-3. Review repository trust prompts before accepting them. Let the assessment initialize its dependencies when imported or first used.\r\n+\r\n+    If the command returns an error, register the PowerShell Gallery:\r\n+\r\n+    ```powershell\r\n+    Register-PSResourceRepository -PSGallery\r\n+    ```\r\n+3. Install the stable assessment package for your user from the PowerShell Gallery:\r\n+\r\n+    ```powershell\r\n+    Install-PSResource -Name ZeroTrustAssessment -Repository PSGallery -Scope CurrentUser\r\n+    ```\r\n+4. Review repository trust prompts before accepting them. Let the assessment initialize its dependencies when imported or first used.\r\n+5. Confirm that the package is installed:\r\n+\r\n+    ```powershell\r\n+    Get-InstalledPSResource -Name ZeroTrustAssessment\r\n+    ```\r\n+\r\n+Note\r\n+\r\n+Without `-Repository`, `Install-PSResource` and `Update-PSResource` search every registered repository in priority order. They can report errors from repositories that don't host the package, such as `Not Found` or a missing Azure Artifacts Credential Provider, even when the command succeeds. Use `Get-InstalledPSResource` to check the result. The assessment also resolves its bundled modules from your registered repositories. If your organization requires an internal feed instead of the PowerShell Gallery, use that repository name with `-Repository`, and make sure the feed also hosts the bundled modules.\r\n \r\n To opt into a prerelease package instead, use:\r\n \r\n ```powershell\r\n-Install-PSResource -Name ZeroTrustAssessment -Prerelease -Scope CurrentUser\r\n+Install-PSResource -Name ZeroTrustAssessment -Prerelease -Repository PSGallery -Scope CurrentUser\r\n ```\r\n \r\n Installing a prerelease selects a package version. The assessment's `-Preview` switch enables preview-only features when present; it isn't required for the seven current pillars. Neither option means every repository change has been published.\r\n \r\n-To update an existing stable installation, run `Update-PSResource -Name ZeroTrustAssessment`, then start a fresh PowerShell process. You don't need to remove unrelated modules to update the assessment.\r\n+To update an existing stable installation, run:\r\n+\r\n+```powershell\r\n+Update-PSResource -Name ZeroTrustAssessment -Repository PSGallery\r\n+```\r\n+\r\n+The command doesn't return output when the latest version is already installed. To check the installed versions, run `Get-InstalledPSResource -Name ZeroTrustAssessment`. Then start a fresh PowerShell process. You don't need to remove unrelated modules to update the assessment.\r\n \r\n ### Bundled PowerShell modules\r\n \r\n@@ -99,6 +125,16 @@ The [development module manifest](https://github.com/microsoft/zerotrustassessme\n \r\n The [dependency initializer](https://github.com/microsoft/zerotrustassessment/blob/6a304637fc53846fd55182d495b6a2980f30b434/src/powershell/Initialize-Dependencies.ps1) resolves these versions into `%APPDATA%\\ZeroTrustAssessment\\Modules` on Windows or `~/.cache/ZeroTrustAssessment/Modules` on macOS/Linux. It prepends that cache to `$env:PSModulePath`. Don't substitute arbitrary dependency versions.\r\n \r\n+If `Import-Module ZeroTrustAssessment` reports `Failed to save module`, another registered repository returned an error and the bundled module wasn't saved. Save the bundled modules from the repository you install from, then start a fresh PowerShell process. If you install from an internal feed, replace `PSGallery` with that repository name.\r\n+\r\n+```powershell\r\n+$zt = Get-Module -Name ZeroTrustAssessment -ListAvailable | Sort-Object Version -Descending | Select-Object -First 1\r\n+$manifest = Import-PowerShellDataFile -Path $zt.Path\r\n+$cache = Join-Path $env:APPDATA 'ZeroTrustAssessment\\Modules'\r\n+@($manifest.RequiredModules) + @($manifest.PrivateData.XPlatPowerShellRequiredModules) + @($manifest.PrivateData.WindowsPowerShellRequiredModules) |\r\n+    ForEach-Object { Save-PSResource -Name $_.ModuleName -Version $_.RequiredVersion -Repository PSGallery -Path $cache -TrustRepository }\r\n+```\r\n+\r\n ### Use a clean assessment host\r\n \r\n A dedicated Windows VM with PowerShell 7, the Visual C++ Redistributable, and the assessment's dependencies minimizes assembly conflicts.\r\n",
+      "baseCommitSha": "70536890397a92263648a8a2888256fcdd6765bb",
+      "commitSha": "cbd21f773c6a2662c11c90095f42fd2f6e6681f5",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-16 16:15:43 +0000",
+      "githubUrl": "https://github.com/merill/security-docs-mirror/blob/main/security-docs/zero-trust/assessment/get-started.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/security/zero-trust/assessment/get-started",
+      "eventId": "security-docs:cbd21f773c6a2662c11c90095f42fd2f6e6681f5:modified:security-docs/zero-trust/assessment/get-started.md",
+      "firstSeenAt": "2026-12-16T20:28:23.803Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Zero Trust Assessment setup now uses explicit PowerShell Gallery commands",
+        "summary": "The setup steps now verify or register PSGallery, specify it for installation and updates, confirm installed versions, and add troubleshooting for repository-related module errors.",
+        "adminImpact": "Administrators should use the explicit PSGallery commands to reduce installation and update errors, especially when multiple repositories are registered.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
   "deletedFiles": [],
   "messageCenterItems": [],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 8,
+    "totalCommits": 2,
+    "totalFiles": 9,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 8 new, 0 updated, and 0 removed Microsoft security guidance documentation files across 1 documentation area.",
+    "overview": "Today's report includes 8 new, 1 updated, and 0 removed Microsoft security guidance documentation files across 2 documentation areas.",
     "groups": [
       {
         "category": "Doc update",
@@ -236,6 +263,14 @@
           "security-docs/saf/scenarios/minimize-damage/ai-enabled-attacks-secure-internet-facing-applications.md",
           "security-docs/saf/scenarios/minimize-damage/ai-enabled-attacks-tactical.md"
         ]
+      },
+      {
+        "category": "Doc update",
+        "title": "Zero Trust",
+        "summary": "The setup steps now verify or register PSGallery, specify it for installation and updates, confirm installed versions, and add troubleshooting for repository-related module errors.",
+        "sourceFiles": [
+          "security-docs/zero-trust/assessment/get-started.md"
+        ]
       }
     ],
     "highlights": [
@@ -243,6 +278,11 @@
         "category": "Doc update",
         "headline": "Microsoft security guidance",
         "detail": "A new Microsoft Learn article documents Microsoft DART’s approach to containing and recovering from active AI-enabled intrusions across Microsoft Entra ID, Azure, and Microsoft 365 environments. Microsoft added an overview describing AI-enabled attack risks and directing readers to Prepare, Tactical, and Contain and recover guidance. A new Security rapid modernization plan organizes 10 steps across four phases, assigns responsibilities to business, security, and technology teams, and links related tactical guidance. It emphasizes recovery and response, including critical-system protection, backups, and incident-response capacity. A Microsoft Learn guide covers app registrations, service prin"
+      },
+      {
+        "category": "Doc update",
+        "headline": "Zero Trust",
+        "detail": "The setup steps now verify or register PSGallery, specify it for installation and updates, confirm installed versions, and add troubleshooting for repository-related module errors."
       }
     ],
     "generatedBy": "fallback"
