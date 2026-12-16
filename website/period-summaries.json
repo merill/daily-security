@@ -231,31 +231,43 @@
       }
     },
     "2026-12-15": {
-      "headline": "Cryptographic agility guidance elevates post-quantum migration as an urgent use case",
-      "overview": "The period was dominated by mechanical Learn updates: all 379 recorded changes were updates, with no new or removed items. Most supplied examples normalize metadata, titles, taxonomy, dates, or feedback links. The meaningful exceptions broaden cryptographic-agility planning for AI-assisted threats and refresh Microsoft’s cybersecurity reference architectures.",
-      "adminImpact": "No product setting, migration deadline, availability change, or required configuration action is identified. Security architects should use the revised cryptographic-agility guidance when inventorying and prioritizing dependencies for post-quantum cryptography, and review the refreshed reference architectures when planning modernization.",
+      "headline": "Post-quantum migration guidance expands cryptographic agility for AI-assisted threats",
+      "overview": "The period’s substantive changes are concentrated in Zero Trust and security-architecture guidance. The cryptographic-agility plan now defines rapid, safe algorithm changes, includes traditional and AI-assisted cryptanalysis in its threat context, and presents post-quantum cryptography migration as an urgent use of agility. The MCRA page also links to a December 2026 presentation and records refreshed Security RaMP, Microsoft Agent 365, and Microsoft Foundry architectures. Two other updates were limited to metadata, title, or example-formatting maintenance.",
+      "adminImpact": "Security architects should use the expanded cryptographic-agility guidance to discover, prioritize, and update cryptographic dependencies across security domains, and review the refreshed MCRA materials and Security RaMP when planning modernization. The application-investigation and SDL sample edits specify no migration, deadline, configuration, or process change.",
       "keyChanges": [
         {
-          "title": "Cryptographic-agility guidance adds AI-assisted cryptanalysis and urgent PQC migration",
-          "detail": "The article now defines cryptographic agility as rapidly and safely changing algorithms, expands its threat context to traditional and AI-assisted cryptanalysis, and identifies post-quantum cryptography migration as an urgent use of that agility. It gives administrators broader planning guidance for discovering, prioritizing, and updating cryptographic dependencies across security domains.",
+          "title": "Cryptographic-agility guidance now prioritizes post-quantum migration",
+          "detail": "The updated plan defines cryptographic agility as rapidly and safely changing algorithms, broadens the threat context to traditional and AI-assisted cryptanalysis, and emphasizes PQC migration as an urgent use of agility. It provides broader planning guidance for discovering, prioritizing, and updating cryptographic dependencies.",
           "product": "Zero Trust",
-          "sourceId": "doc-2026-12-15-plan-cryptographic-agility-and-post-quantum-readiness-45"
+          "sourceId": "doc-2026-12-15-plan-cryptographic-agility-and-post-quantum-readiness-02"
         },
         {
-          "title": "MCRA refresh adds December 2026 architecture material",
-          "detail": "The Microsoft Cybersecurity Reference Architectures page now links to the December 2026 presentation and documents refreshed architectures, including Security RaMP, Microsoft Agent 365, and Microsoft Foundry updates. The material is relevant to security-modernization planning; no implementation step is specified.",
+          "title": "MCRA adds December architectures and refreshed modernization references",
+          "detail": "The Microsoft Cybersecurity Reference Architectures page now links to the December 2026 presentation and documents refreshed architectures, including updates to Security RaMP, Microsoft Agent 365, and Microsoft Foundry. Administrators can review these materials when planning security modernization; no specific required action is stated.",
           "product": "Security adoption",
-          "sourceId": "doc-2026-12-15-microsoft-cybersecurity-reference-architectures-mcra-260"
+          "sourceId": "doc-2026-12-15-microsoft-cybersecurity-reference-architectures-mcra-03"
+        },
+        {
+          "title": "Application-investigation guidance receives readability and metadata maintenance",
+          "detail": "The compromised and malicious applications investigation page had its metadata normalized, its title shortened, and a PowerShell example reformatted for readability. The update states no migration, deadline, or configuration change.",
+          "product": "Security operations",
+          "sourceId": "doc-2026-12-15-compromised-and-malicious-applications-investigation-04"
+        },
+        {
+          "title": "SDL Security Bug Bar sample metadata and title formatting are simplified",
+          "detail": "The sample page’s schema, platform, locale, date, moniker, product, and feedback fields were normalized, and the title formatting was simplified. Its existing description and disclaimer remain, with no configuration or process change required.",
+          "product": "Security engineering",
+          "sourceId": "doc-2026-12-15-sdl-security-bug-bar-sample-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T02:45:06.158Z",
+      "generatedAt": "2026-12-16T04:50:28.556Z",
       "usage": {
-        "inputTokens": 5952,
-        "outputTokens": 1592,
-        "costUsd": 0.003101
+        "inputTokens": 1430,
+        "outputTokens": 1097,
+        "costUsd": 0.001602
       }
     }
   },
@@ -431,37 +443,43 @@
       }
     },
     "2026-12-14": {
-      "headline": "PQC migration urgency sharpens alongside refreshed Agent 365 and Foundry guidance",
-      "overview": "The week’s 379 supplied changes were all updates, with no new or removed items and no Message Center notices. Most representative entries were Learn metadata, taxonomy, title, and feedback-link maintenance. The substantive exceptions were expanded cryptographic-agility guidance and refreshed Microsoft Cybersecurity Reference Architectures covering Security RaMP, Microsoft Agent 365, and Microsoft Foundry.",
-      "adminImpact": "Use the revised cryptographic-agility guidance to support discovery, prioritization, and updates to cryptographic dependencies, with particular attention to post-quantum cryptography migration. Administrators planning security modernization should review the December 2026 MCRA presentation and its refreshed architectures. The metadata-focused updates indicate no configuration or migration action.",
+      "headline": "Cryptographic agility guidance elevates post-quantum migration and AI-assisted cryptanalysis threats",
+      "overview": "The most consequential update broadens Zero Trust planning guidance around cryptographic agility, defining it as the ability to change algorithms rapidly and safely and emphasizing post-quantum cryptography migration as an urgent use case. The Microsoft Cybersecurity Reference Architectures page also links to a December 2026 presentation and refreshed Security RaMP, Microsoft Agent 365, and Microsoft Foundry architectures. Two other updates are editorial: one reformats a PowerShell example and normalizes metadata, while the SDL sample receives metadata and title cleanup.",
+      "adminImpact": "Security architects should use the expanded cryptographic-agility guidance to discover, prioritize, and update cryptographic dependencies across security domains, and review the refreshed MCRA materials when planning modernization. The supplied evidence identifies no migration deadline, configuration change, or required process change for the other updates.",
       "keyChanges": [
         {
-          "title": "Cryptographic agility guidance now covers AI-assisted cryptanalysis and urgent PQC migration",
-          "detail": "The Zero Trust article now defines cryptographic agility as rapidly and safely changing algorithms, expands its threat context to include traditional and AI-assisted cryptanalysis, and emphasizes post-quantum cryptography migration as an urgent use of agility. It provides broader planning guidance for discovering, prioritizing, and updating cryptographic dependencies across security domains.",
+          "title": "Post-quantum migration becomes an urgent cryptographic-agility use case",
+          "detail": "The Zero Trust guidance now defines cryptographic agility as changing algorithms rapidly and safely, expands the threat context to traditional and AI-assisted cryptanalysis, and emphasizes post-quantum cryptography migration as an urgent application. Wording and page metadata were also refreshed.",
           "product": "Zero Trust",
-          "sourceId": "doc-2026-12-15-plan-cryptographic-agility-and-post-quantum-readiness-45"
+          "sourceId": "doc-2026-12-15-plan-cryptographic-agility-and-post-quantum-readiness-02"
         },
         {
-          "title": "MCRA links the December 2026 presentation and refreshed security architectures",
-          "detail": "The Microsoft Cybersecurity Reference Architectures page now links to the December 2026 presentation and documents refreshed architectures, including Security RaMP, Microsoft Agent 365, and Microsoft Foundry updates. Administrators planning security modernization should review the updated architectures and Security RaMP.",
+          "title": "MCRA links December 2026 materials and refreshed architecture guidance",
+          "detail": "The Microsoft Cybersecurity Reference Architectures page now links to the December 2026 presentation and documents refreshed Security RaMP, Microsoft Agent 365, and Microsoft Foundry architectures. The supplied guidance says to review these materials when planning security modernization.",
           "product": "Security adoption",
-          "sourceId": "doc-2026-12-15-microsoft-cybersecurity-reference-architectures-mcra-260"
+          "sourceId": "doc-2026-12-15-microsoft-cybersecurity-reference-architectures-mcra-03"
         },
         {
-          "title": "Privileged-access architecture guidance standardizes Learn metadata",
-          "detail": "The “Plan a privileged access architecture” page normalized its schema, collection, date format, moniker field, and feedback link, while its title and description remained unchanged. The update affects cataloging and feedback access; no configuration or migration action is indicated.",
-          "product": "Privileged access",
-          "sourceId": "doc-2026-12-15-plan-a-privileged-access-architecture-128"
+          "title": "Application investigation guidance gets a reformatted PowerShell example",
+          "detail": "The Compromised and malicious applications investigation page received normalized metadata, a shortened title, and a PowerShell example reformatted for readability. No migration, deadline, or configuration change is stated.",
+          "product": "Security operations",
+          "sourceId": "doc-2026-12-15-compromised-and-malicious-applications-investigation-04"
+        },
+        {
+          "title": "SDL Security Bug Bar sample receives metadata and title cleanup",
+          "detail": "The sample’s schema, platform, locale, date, moniker, product, and feedback fields were normalized, and title formatting was simplified. Its existing description and disclaimer remain; no configuration or process change is required.",
+          "product": "Security engineering",
+          "sourceId": "doc-2026-12-15-sdl-security-bug-bar-sample-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T02:45:06.158Z",
+      "generatedAt": "2026-12-16T04:50:28.556Z",
       "usage": {
-        "inputTokens": 9965,
-        "outputTokens": 3077,
-        "costUsd": 0.005685
+        "inputTokens": 1242,
+        "outputTokens": 1320,
+        "costUsd": 0.001832
       }
     }
   },
@@ -513,42 +531,48 @@
       }
     },
     "2026-12": {
-      "headline": "Cryptographic agility guidance elevates post-quantum migration as an urgent priority",
-      "overview": "The period’s clearest substantive shift is in Zero Trust cryptographic guidance: post-quantum cryptography (PQC) migration is explicitly framed as an urgent use of cryptographic agility, alongside threats from traditional and AI-assisted cryptanalysis. Secure Future Initiative identity guidance was recast around six complementary practices, and Microsoft Cybersecurity Reference Architectures gained December updates. Much of the remaining activity was Learn metadata, taxonomy, title, date, and feedback-link maintenance; all 380 supplied entries were updates, with no new, removed, or Message Center items.",
-      "adminImpact": "Security architects should use the revised cryptographic guidance to plan discovery, prioritization, and updates to cryptographic dependencies across security domains. Identity teams should assess the six practices against exposure, dependencies, readiness, licensing, and supported scenarios when planning phishing-resistant authentication, privilege reduction, access policies, and identity-risk controls. Teams planning security modernization should review the updated MCRA presentation and architectures; the metadata-focused updates identify no configuration change, migration, or deadline.",
+      "headline": "Expanded cryptographic-agility guidance makes post-quantum migration an urgent use case",
+      "overview": "December’s substantive guidance revisions centered on cryptographic agility and identity security. The Zero Trust article now defines cryptographic agility as rapidly and safely changing algorithms, expands its threat context to traditional and AI-assisted cryptanalysis, and emphasizes post-quantum cryptography migration as an urgent use. Secure Future Initiative guidance now presents six identity-security practices as complementary and ties implementation to exposure, dependencies, readiness, licensing, and supported scenarios. Microsoft Cybersecurity Reference Architectures materials were also refreshed, while the remaining updates were metadata, title, and example-formatting edits.",
+      "adminImpact": "Security architects should use the expanded cryptographic-agility guidance to discover, prioritize, and update cryptographic dependencies across security domains; apply the revised identity guidance when planning phishing-resistant authentication, privilege reduction, access policies, and identity-risk controls; and review the refreshed reference architectures for modernization planning. No configuration change, migration deadline, or required process change is stated for the editorial updates.",
       "keyChanges": [
         {
-          "title": "Zero Trust guidance broadens cryptographic agility to AI-assisted threats and PQC",
-          "detail": "The article now defines cryptographic agility as rapidly and safely changing algorithms; its threat context includes traditional and AI-assisted cryptanalysis, and it emphasizes PQC migration as an urgent use of agility. The revised guidance supports discovery, prioritization, and updates to cryptographic dependencies across security domains.",
+          "title": "Cryptographic agility guidance expands its post-quantum and threat framing",
+          "detail": "The Zero Trust guidance now defines cryptographic agility as changing algorithms rapidly and safely, adds traditional and AI-assisted cryptanalysis to the threat context, and identifies post-quantum cryptography migration as an urgent use case. It supports discovery, prioritization, and updating of cryptographic dependencies across security domains.",
           "product": "Zero Trust",
-          "sourceId": "doc-2026-12-15-plan-cryptographic-agility-and-post-quantum-readiness-45"
+          "sourceId": "doc-2026-12-15-plan-cryptographic-agility-and-post-quantum-readiness-02"
         },
         {
-          "title": "Identity guidance recasts six security practices as complementary for AI readiness",
-          "detail": "The Secure Future Initiative guidance was rewritten to present six identity-security practices as complementary, with implementation based on exposure, dependencies, readiness, licensing, and supported scenarios. Administrators can use the revised framework when planning phishing-resistant authentication, privilege reduction, access policies, and identity-risk controls.",
+          "title": "Identity guidance links six complementary practices to implementation readiness",
+          "detail": "The Secure Future Initiative article reframes six identity-security practices as complementary rather than standalone choices. It directs implementation decisions around exposure, dependencies, readiness, licensing, and supported scenarios, covering planning for phishing-resistant authentication, privilege reduction, access policies, and identity-risk controls.",
           "product": "Secure Future Initiative",
           "sourceId": "doc-2026-12-03-secure-identity-to-get-ready-for-ai-01"
         },
         {
-          "title": "MCRA adds December architecture coverage for Security RaMP, Agent 365, and Foundry",
-          "detail": "The Microsoft Cybersecurity Reference Architectures page now links to the December 2026 presentation and documents refreshed architectures, including Security RaMP, Microsoft Agent 365, and Microsoft Foundry updates. Security modernization planners should review the revised architecture material.",
+          "title": "Reference architectures add December materials and refreshed modernization patterns",
+          "detail": "The Microsoft Cybersecurity Reference Architectures page now links to a December 2026 presentation and documents refreshed Security RaMP, Microsoft Agent 365, and Microsoft Foundry architectures. The material is relevant to security-modernization planning; no specific administrator action is prescribed.",
           "product": "Security adoption",
-          "sourceId": "doc-2026-12-15-microsoft-cybersecurity-reference-architectures-mcra-260"
+          "sourceId": "doc-2026-12-15-microsoft-cybersecurity-reference-architectures-mcra-03"
+        },
+        {
+          "title": "The application-investigation example was reformatted for readability",
+          "detail": "The compromised and malicious applications investigation page received normalized metadata, a shortened title, and PowerShell example formatting changes. The supplied evidence states no migration, deadline, or configuration change.",
+          "product": "Security operations",
+          "sourceId": "doc-2026-12-15-compromised-and-malicious-applications-investigation-04"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T02:45:06.158Z",
+      "generatedAt": "2026-12-16T04:50:28.556Z",
       "usage": {
-        "inputTokens": 6045,
-        "outputTokens": 2405,
-        "costUsd": 0.004095
+        "inputTokens": 1686,
+        "outputTokens": 1642,
+        "costUsd": 0.002308
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-15T02:45:06.158Z",
+  "generatedAt": "2026-12-16T04:50:28.556Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -595,18 +619,24 @@
       "outputTokens": 7074,
       "requests": 3,
       "costUsd": 0.012881
+    },
+    "2026-12-16": {
+      "inputTokens": 4358,
+      "outputTokens": 4059,
+      "requests": 3,
+      "costUsd": 0.005742
     }
   },
   "lastRun": {
-    "inputTokens": 21962,
-    "outputTokens": 7074,
+    "inputTokens": 4358,
+    "outputTokens": 4059,
     "requests": 3,
-    "costUsd": 0.012881
+    "costUsd": 0.005742
   },
   "totalUsage": {
-    "inputTokens": 98825,
-    "outputTokens": 53643,
-    "requests": 30,
-    "costUsd": 0.084137
+    "inputTokens": 103183,
+    "outputTokens": 57702,
+    "requests": 33,
+    "costUsd": 0.089879
   }
 }
