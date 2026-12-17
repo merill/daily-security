@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "security-docs/saf/foundations/post-quantum-cryptography-readiness.md",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "changes": 4,
+      "patch": "diff --git a/security-docs/saf/foundations/post-quantum-cryptography-readiness.md b/security-docs/saf/foundations/post-quantum-cryptography-readiness.md\nindex 9266d27..cb2e380 100644\n--- a/security-docs/saf/foundations/post-quantum-cryptography-readiness.md\n+++ b/security-docs/saf/foundations/post-quantum-cryptography-readiness.md\n@@ -11,7 +11,7 @@ feedback_system: Standard\n feedback_help_link_type: ''\n ms.author: mas\n author: MarkSimos\n-ms.date: 2026-12-08T00:00:00Z\n+ms.date: 2026-12-16T00:00:00Z\n ms.service: security\n ms.subservice: zero-trust\n ms.topic: concept-article\n@@ -78,6 +78,8 @@ This is why cryptographic agility is critical, not optional.\n \r\n The objective isn't only to replace today's vulnerable algorithms. Organizations need the ability to change cryptography repeatedly as standards, threats, implementations, and cryptanalytic understanding evolve. **PQC creates the immediate migration need; cryptographic agility creates the durable ability to adapt as cryptography changes again.**\r\n \r\n+For a short video overview of how quantum computing and AI affect today's cryptography, and what organizations can do now, see *Tech in Five: What's the fuss with cryptography right now?* by John Savill.\r\n+\r\n ## Use hybrid cryptography to avoid single-algorithm risk\r\n \r\n Hybrid cryptography combines two or more independent algorithms, typically an established classical algorithm and a quantum-resistant algorithm, in the same key exchange or signature. When properly constructed, a hybrid approach remains secure as long as at least one of its algorithms remains secure. This approach is like using two different locks on a door: an attacker must defeat both.\r\n",
+      "baseCommitSha": "cbd21f773c6a2662c11c90095f42fd2f6e6681f5",
+      "commitSha": "804fd0c1cc32df598460ecfdca17f603385b897c",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-16 22:14:22 +0000",
+      "githubUrl": "https://github.com/merill/security-docs-mirror/blob/main/security-docs/saf/foundations/post-quantum-cryptography-readiness.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/security/saf/foundations/post-quantum-cryptography-readiness",
+      "eventId": "security-docs:804fd0c1cc32df598460ecfdca17f603385b897c:modified:security-docs/saf/foundations/post-quantum-cryptography-readiness.md",
+      "firstSeenAt": "2026-12-17T02:29:11.663Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Post-quantum cryptography guidance updated with video resource",
+        "summary": "The page date changed to December 16, 2026, and a short video overview about quantum computing, AI, and current cryptography was added.",
+        "adminImpact": "Administrators can use the new video to understand cryptography readiness considerations; no action is required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft security guidance documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft security guidance",
+        "summary": "The page date changed to December 16, 2026, and a short video overview about quantum computing, AI, and current cryptography was added.",
+        "sourceFiles": [
+          "security-docs/saf/foundations/post-quantum-cryptography-readiness.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft security guidance",
+        "detail": "The page date changed to December 16, 2026, and a short video overview about quantum computing, AI, and current cryptography was added."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
