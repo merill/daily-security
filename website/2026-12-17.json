@@ -26,25 +26,52 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "security-docs/saf/foundations/post-quantum-cryptography-readiness.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/security-docs/saf/foundations/post-quantum-cryptography-readiness.md b/security-docs/saf/foundations/post-quantum-cryptography-readiness.md\nindex cb2e380..0979e80 100644\n--- a/security-docs/saf/foundations/post-quantum-cryptography-readiness.md\n+++ b/security-docs/saf/foundations/post-quantum-cryptography-readiness.md\n@@ -78,7 +78,7 @@ This is why cryptographic agility is critical, not optional.\n \r\n The objective isn't only to replace today's vulnerable algorithms. Organizations need the ability to change cryptography repeatedly as standards, threats, implementations, and cryptanalytic understanding evolve. **PQC creates the immediate migration need; cryptographic agility creates the durable ability to adapt as cryptography changes again.**\r\n \r\n-For a short video overview of how quantum computing and AI affect today's cryptography, and what organizations can do now, see *Tech in Five: What's the fuss with cryptography right now?* by John Savill.\r\n+For a video walkthrough of what hybrid cryptography is, why quantum computing and AI make it important, and what organizations can do now, see *What is Hybrid Cryptography?* by John Savill.\r\n \r\n ## Use hybrid cryptography to avoid single-algorithm risk\r\n \r\n",
+      "baseCommitSha": "f0ab18b5ab22fc47a3a6e3f015be0917580c1416",
+      "commitSha": "f68c5f0075a9ec6d15e31a5a516ebeeaa965a4b9",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-17 10:15:38 +0000",
+      "githubUrl": "https://github.com/merill/security-docs-mirror/blob/main/security-docs/saf/foundations/post-quantum-cryptography-readiness.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/security/saf/foundations/post-quantum-cryptography-readiness",
+      "eventId": "security-docs:f68c5f0075a9ec6d15e31a5a516ebeeaa965a4b9:modified:security-docs/saf/foundations/post-quantum-cryptography-readiness.md",
+      "firstSeenAt": "2026-12-17T14:27:18.548Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Updated video resource for hybrid cryptography guidance",
+        "summary": "The page now links to John Savill’s “What is Hybrid Cryptography?” video, replacing the previous cryptography overview video. The description now focuses on hybrid cryptography and its importance amid quantum computing and AI.",
+        "adminImpact": "Administrators can use the updated video as a resource when reviewing hybrid cryptography readiness.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
   "deletedFiles": [],
   "messageCenterItems": [],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 1,
+    "totalCommits": 2,
+    "totalFiles": 2,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft security guidance documentation files across 1 documentation area.",
+    "overview": "Today's report includes 0 new, 2 updated, and 0 removed Microsoft security guidance documentation files across 1 documentation area.",
     "groups": [
       {
         "category": "Doc update",
         "title": "Microsoft security guidance",
-        "summary": "The page date changed to December 16, 2026, and a short video overview about quantum computing, AI, and current cryptography was added.",
+        "summary": "The page date changed to December 16, 2026, and a short video overview about quantum computing, AI, and current cryptography was added. The page now links to John Savill’s “What is Hybrid Cryptography?” video, replacing the previous cryptography overview video. The description now focuses on hybrid cryptography and its importance amid quantum computing and AI.",
         "sourceFiles": [
+          "security-docs/saf/foundations/post-quantum-cryptography-readiness.md",
           "security-docs/saf/foundations/post-quantum-cryptography-readiness.md"
         ]
       }
@@ -53,7 +80,7 @@
       {
         "category": "Doc update",
         "headline": "Microsoft security guidance",
-        "detail": "The page date changed to December 16, 2026, and a short video overview about quantum computing, AI, and current cryptography was added."
+        "detail": "The page date changed to December 16, 2026, and a short video overview about quantum computing, AI, and current cryptography was added. The page now links to John Savill’s “What is Hybrid Cryptography?” video, replacing the previous cryptography overview video. The description now focuses on hybrid cryptography and its importance amid quantum computing and AI."
       }
     ],
     "generatedBy": "fallback"

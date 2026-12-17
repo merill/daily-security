@@ -317,25 +317,31 @@
       }
     },
     "2026-12-17": {
-      "headline": "Post-quantum readiness guidance adds video on quantum computing, AI, and cryptography",
-      "overview": "The Post Quantum Cryptography Readiness page was updated with a short video overview covering quantum computing, AI, and current cryptography. Its page date also changed to December 16, 2026.",
-      "adminImpact": "Administrators can use the new video to support cryptography-readiness discussions. No administrative action is required.",
+      "headline": "Post-quantum readiness guidance now centers on hybrid cryptography in a replacement video",
+      "overview": "The Post Quantum Cryptography Readiness page received a focused resource refresh: its video overview was updated, and the prior cryptography overview link was replaced with John Savill’s “What is Hybrid Cryptography?” video. The page description now emphasizes hybrid cryptography amid quantum-computing and AI developments.",
+      "adminImpact": "Administrators reviewing cryptography readiness can use the updated video resource. No administrative action is required.",
       "keyChanges": [
         {
-          "title": "Video added to post-quantum cryptography readiness guidance",
-          "detail": "The Post Quantum Cryptography Readiness page now includes a short overview video addressing quantum computing, AI, and current cryptography; the page date was changed to December 16, 2026.",
+          "title": "Readiness page adds an updated video overview",
+          "detail": "The page date changed to December 16, 2026, and a short video overview covering quantum computing, AI, and current cryptography was added.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-17-post-quantum-cryptography-readiness-01"
+        },
+        {
+          "title": "Cryptography resource now points to hybrid cryptography",
+          "detail": "The page links to John Savill’s “What is Hybrid Cryptography?” video, replacing the previous cryptography overview video. Its description now explains hybrid cryptography and its importance amid quantum computing and AI.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-17-post-quantum-cryptography-readiness-02"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T02:29:15.810Z",
+      "generatedAt": "2026-12-17T14:27:25.076Z",
       "usage": {
-        "inputTokens": 1015,
-        "outputTokens": 467,
-        "costUsd": 0.000763
+        "inputTokens": 1141,
+        "outputTokens": 746,
+        "costUsd": 0.001123
       }
     }
   },
@@ -511,49 +517,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "AI-attack guidance adds 10-step modernization and active-intrusion recovery playbooks",
-      "overview": "The week’s most consequential change was a new Zero Trust guidance set for AI-enabled attacks: a 10-step Security rapid modernization plan across four phases, tactical controls linked to Microsoft Learn setup steps, and a Microsoft DART-based containment and recovery reference for Microsoft Entra ID, Azure, and Microsoft 365. Companion guides address application identities, internet-facing applications, privileged accounts, and identity stores. Existing guidance also received cryptographic-agility, architecture, and PSGallery setup updates, while several other edits were metadata or formatting changes.",
-      "adminImpact": "Use the modernization plan to assign responsibilities and prioritize resilience work, then apply the tactical guidance through approvals, testing, phased rollout, and rollback. Review the new privileged-account and identity-store controls, including the guidance to reduce Global Administrators below five, test break-glass accounts with FIDO2 keys, and enable use alerts. Administrators maintaining the setup tooling should follow the explicit PSGallery verification and installation commands. No deadline or mandatory configuration change is stated.",
+      "headline": "New guidance maps defenses against AI-enabled attacks across identities, apps, and recovery",
+      "overview": "The week brought a substantive expansion of Zero Trust guidance for AI-enabled attacks, spanning tactical controls, modernization planning, internet-facing applications, privileged access, and active-intrusion recovery. The material gives security teams a coordinated planning and response framework; the supplied entries specify no mandatory deadline.",
+      "adminImpact": "Architects can assign owners through the 10-step Security rapid modernization plan, prioritize reviews of internet-facing and privileged assets, and prepare responders for evidence preservation and emergency-access decisions. Administrators should apply changes through approvals, testing, phased rollout, and rollback, while using the privileged-account recommendations to reduce exposure and improve detection.",
       "keyChanges": [
         {
-          "title": "AI-enabled attack defenses now have a tactical implementation guide",
-          "detail": "The new guide identifies common configuration and process gaps in compromised environments, provides numbered controls, links them to Microsoft Learn setup steps, and emphasizes approvals, testing, phased rollout, and rollback. Administrators can use it to prioritize controlled defensive changes.",
-          "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-quickly-put-basic-security-defenses-in-place-against-ai-enabled-attacks-08"
-        },
-        {
-          "title": "Security RaMP organizes AI-attack readiness into 10 steps",
-          "detail": "The new Security rapid modernization plan divides 10 steps across four phases and assigns responsibilities to business, security, and technology teams. Its resilience focus includes protecting critical systems, maintaining backups, and building incident-response capacity.",
+          "title": "Security RaMP gives AI-attack preparation a phased operating model",
+          "detail": "The new plan organizes 10 steps across four phases, assigns responsibilities to business, security, and technology teams, and emphasizes resilience through critical-system protection, backups, and incident-response capacity. It provides a structure for sequencing modernization work and assigning ownership.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-prepare-your-organization-for-ai-enabled-attacks-security-rapid-modernization-plan-ramp-03"
         },
         {
-          "title": "Containment guidance covers active AI intrusions across Microsoft cloud",
-          "detail": "The new Microsoft DART reference describes containment and recovery across Microsoft Entra ID, Azure, and Microsoft 365. It includes scope assessment, evidence preservation, emergency-access considerations, and warnings about disruptive containment actions.",
+          "title": "Tactical guidance turns common AI-attack gaps into controlled security changes",
+          "detail": "The new article identifies configuration and process gaps commonly found in compromised environments, links numbered controls to Microsoft Learn setup steps, and emphasizes approvals, testing, phased rollout, and rollback. Administrators can use it to prioritize defenses without a stated deadline or mandatory configuration change.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-16-quickly-put-basic-security-defenses-in-place-against-ai-enabled-attacks-08"
+        },
+        {
+          "title": "Internet-facing application guidance expands reviews from sites to management interfaces",
+          "detail": "The new guide covers websites, APIs, web platforms, public IPs, DNS names, and management interfaces. It focuses on rapid exploitation, default-installation risks, and AI-assisted attack tooling, giving teams numbered controls and incident references for prioritizing protections.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-16-secure-internet-facing-applications-07"
+        },
+        {
+          "title": "DART containment guidance adds a playbook for active cloud intrusions",
+          "detail": "The new article documents Microsoft DART’s approach across Microsoft Entra ID, Azure, and Microsoft 365. It includes scope considerations, evidence-preservation steps, emergency-access guidance, and warnings about disruptive containment actions for administrators handling an active intrusion.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-contain-and-recover-from-an-active-ai-enabled-intrusion-in-microsoft-cloud-01"
         },
         {
-          "title": "Privileged-account guidance sets concrete quick wins",
-          "detail": "The new guide covers Global Administrators, emergency-access accounts, privileged service accounts, and tenant or billing ownership. Its recommendations include reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use.",
+          "title": "High-privilege account guidance targets Global Administrators and break-glass access",
+          "detail": "The new guide covers Global Administrators, emergency access accounts, privileged service accounts, and tenant or billing ownership. Its recommendations include reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-secure-high-privilege-accounts-05"
-        },
-        {
-          "title": "Setup steps now explicitly target PSGallery for PowerShell modules",
-          "detail": "The Get Started procedure now verifies or registers PSGallery, specifies it for installation and updates, confirms installed versions, and adds troubleshooting for repository-related module errors. This gives administrators a defined path when multiple repositories are registered.",
-          "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-get-started-09"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T02:29:15.810Z",
+      "generatedAt": "2026-12-17T14:27:25.076Z",
       "usage": {
-        "inputTokens": 2585,
-        "outputTokens": 1733,
-        "costUsd": 0.002597
+        "inputTokens": 2711,
+        "outputTokens": 2825,
+        "costUsd": 0.003932
       }
     }
   },
@@ -605,54 +611,54 @@
       }
     },
     "2026-12": {
-      "headline": "AI-attack guidance adds a 10-step modernization plan and DART recovery reference",
-      "overview": "December’s most consequential security work was a new Zero Trust guidance set for AI-enabled attacks. It adds a 10-step Security rapid modernization plan across four phases, tactical defenses linked to Microsoft Learn setup steps, and a Microsoft DART containment-and-recovery reference spanning Microsoft Entra ID, Azure, and Microsoft 365. Companion guidance covers application identities, internet-facing applications, privileged accounts, and identity stores. Separate updates sharpen cryptographic-agility planning, refresh reference architectures, and make PSGallery setup prerequisites explicit; several other edits were limited to metadata or formatting.",
-      "adminImpact": "Security architects can use the modernization plan to assign business, security, and technology ownership and prioritize resilience work. Administrators can apply the tactical controls through approvals, testing, phased rollout, and rollback, while incident responders can use the DART reference for scoping, evidence preservation, emergency-access considerations, and containment decisions. Review the privileged-account recommendations, including reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling use alerts. Identity teams should apply the revised six-practice framework according to exposure, dependencies, readiness, licensing, and supported scenarios. No deadline or mandatory configuration change is stated.",
+      "headline": "New AI-attack guidance maps defenses, modernization, and cloud intrusion recovery",
+      "overview": "December introduced a coordinated Zero Trust guidance set for AI-enabled attacks. It spans a 10-step, four-phase Security rapid modernization plan, tactical controls, app and privileged-identity protection, and Microsoft cloud intrusion recovery. Separate updates refined cryptographic-agility and post-quantum planning, identity-security implementation factors, and the PSGallery installation procedure.",
+      "adminImpact": "Security architects can assign ownership through the Security rapid modernization plan, prioritize reviews of app identities and privileged access, and prepare responders for evidence preservation and emergency-access decisions. Tactical changes should use approvals, testing, phased rollout, and rollback. The supplied guidance states no mandatory deadline or required configuration change.",
       "keyChanges": [
         {
-          "title": "Security RaMP organizes AI-attack modernization into four phases",
-          "detail": "The new Security rapid modernization plan defines 10 steps across four phases, assigns responsibilities to business, security, and technology teams, and emphasizes recovery capacity through critical-system protection, backups, and incident response.",
+          "title": "Security RaMP turns AI-attack preparation into a four-phase ownership plan",
+          "detail": "The new Security rapid modernization plan defines 10 steps across four phases, assigns responsibilities to business, security, and technology teams, and links tactical guidance. Its resilience work includes protecting critical systems, maintaining backups, and building incident-response capacity.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-prepare-your-organization-for-ai-enabled-attacks-security-rapid-modernization-plan-ramp-03"
         },
         {
-          "title": "Tactical guidance turns AI-defense priorities into controlled implementation steps",
-          "detail": "The basic-defenses guide identifies configuration and process gaps commonly found in compromised environments, links numbered controls to Microsoft Learn setup procedures, and calls for approvals, testing, phased rollout, and rollback.",
+          "title": "Tactical guidance adds numbered controls and controlled-change procedures",
+          "detail": "The new defenses article identifies configuration and process gaps common in compromised environments, connects them to AI-driven attack speed and scale, and links Microsoft Learn setup steps. It explicitly covers approvals, testing, phased rollout, and rollback.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-quickly-put-basic-security-defenses-in-place-against-ai-enabled-attacks-08"
         },
         {
-          "title": "DART reference documents containment and recovery across Microsoft cloud services",
-          "detail": "The new incident-response article describes Microsoft DART’s approach across Microsoft Entra ID, Azure, and Microsoft 365, including scoping, evidence preservation, emergency-access considerations, and warnings about disruptive containment actions.",
+          "title": "App-identity guidance targets exposed and over-permissioned credentials",
+          "detail": "The new guide covers app registrations, service principals, managed identities, permissions, owners, and credentials. Its controls and quick wins give administrators a basis for reviewing app-identity exposure and reducing risks from exposed secrets or excessive permissions.",
           "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-contain-and-recover-from-an-active-ai-enabled-intrusion-in-microsoft-cloud-01"
+          "sourceId": "doc-2026-12-16-secure-app-identities-04"
         },
         {
-          "title": "Privileged-account guidance sets concrete quick wins for administrators",
-          "detail": "The guide covers Global Administrators, emergency-access accounts, privileged service accounts, and tenant or billing ownership. Its recommendations include reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use.",
+          "title": "Privileged-account guidance sets concrete Global Admin and break-glass checks",
+          "detail": "The guide addresses Global Administrators, emergency-access accounts, privileged service accounts, and tenant or billing ownership. Its quick wins include reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-secure-high-privilege-accounts-05"
         },
         {
-          "title": "Identity guidance reframes six practices around deployment readiness",
-          "detail": "The revised Secure Future Initiative article presents six identity-security practices as complementary and says implementation should be based on exposure, dependencies, readiness, licensing, and supported scenarios.",
-          "product": "Secure Future Initiative",
-          "sourceId": "doc-2026-12-03-secure-identity-to-get-ready-for-ai-01"
+          "title": "DART recovery guidance covers active AI-enabled Microsoft cloud intrusions",
+          "detail": "The new incident-response article documents containment and recovery across Microsoft Entra ID, Azure, and Microsoft 365. It covers scoping, evidence preservation, emergency-access considerations, and the potential disruption caused by containment actions.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-16-contain-and-recover-from-an-active-ai-enabled-intrusion-in-microsoft-cloud-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T02:29:15.810Z",
+      "generatedAt": "2026-12-17T14:27:25.076Z",
       "usage": {
-        "inputTokens": 3067,
-        "outputTokens": 2962,
-        "costUsd": 0.004168
+        "inputTokens": 3114,
+        "outputTokens": 3747,
+        "costUsd": 0.005119
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-17T02:29:15.810Z",
+  "generatedAt": "2026-12-17T14:27:25.076Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -707,22 +713,22 @@
       "costUsd": 0.02977
     },
     "2026-12-17": {
-      "inputTokens": 6667,
-      "outputTokens": 5162,
-      "requests": 3,
-      "costUsd": 0.007528
+      "inputTokens": 13633,
+      "outputTokens": 12480,
+      "requests": 6,
+      "costUsd": 0.017703
     }
   },
   "lastRun": {
-    "inputTokens": 6667,
-    "outputTokens": 5162,
+    "inputTokens": 6966,
+    "outputTokens": 7318,
     "requests": 3,
-    "costUsd": 0.007528
+    "costUsd": 0.010175
   },
   "totalUsage": {
-    "inputTokens": 124641,
-    "outputTokens": 80422,
-    "requests": 42,
-    "costUsd": 0.121435
+    "inputTokens": 131607,
+    "outputTokens": 87740,
+    "requests": 45,
+    "costUsd": 0.13161
   }
 }
