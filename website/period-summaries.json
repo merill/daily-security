@@ -343,6 +343,34 @@
         "outputTokens": 746,
         "costUsd": 0.001123
       }
+    },
+    "2026-12-18": {
+      "headline": "Hybrid TLS 1.3 guidance adds post-quantum planning for Azure and Windows",
+      "overview": "Two new Zero Trust articles provide planning and implementation guidance for hybrid cryptography and TLS 1.3 hybrid post-quantum key exchange. The material covers negotiation behavior, security rationale, and validation across Windows and selected Azure services; it does not state a migration deadline or required configuration change.",
+      "adminImpact": "Security architects can use the guidance to assess post-quantum readiness and plan TLS 1.3 adoption for data in transit. Administrators are not given a mandatory migration, deadline, or configuration action in the supplied evidence.",
+      "keyChanges": [
+        {
+          "title": "Hybrid cryptography guidance covers Azure Front Door, App Service, and Windows",
+          "detail": "The new article explains hybrid cryptography and hybrid TLS 1.3 key-exchange negotiation, its security rationale, and planning, implementation, and validation considerations for Azure Front Door, Azure App Service, and Windows. It provides readiness guidance without specifying a required migration or configuration change.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-18-use-hybrid-cryptography-for-data-in-transit-01"
+        },
+        {
+          "title": "TLS 1.3 article outlines hybrid post-quantum key-exchange implementation",
+          "detail": "The new guidance explains TLS 1.3’s role in hybrid post-quantum cryptography, implementation on Windows and Azure services, and planning considerations as standards and platform support evolve. Administrators can use it to plan TLS 1.3 adoption and data-in-transit protection.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-18-implement-tls-1-3-with-hybrid-post-quantum-key-exchange-02"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-18T20:27:31.180Z",
+      "usage": {
+        "inputTokens": 1183,
+        "outputTokens": 881,
+        "costUsd": 0.001294
+      }
     }
   },
   "weeks": {
@@ -517,49 +545,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "New guidance maps defenses against AI-enabled attacks across identities, apps, and recovery",
-      "overview": "The week brought a substantive expansion of Zero Trust guidance for AI-enabled attacks, spanning tactical controls, modernization planning, internet-facing applications, privileged access, and active-intrusion recovery. The material gives security teams a coordinated planning and response framework; the supplied entries specify no mandatory deadline.",
-      "adminImpact": "Architects can assign owners through the 10-step Security rapid modernization plan, prioritize reviews of internet-facing and privileged assets, and prepare responders for evidence preservation and emergency-access decisions. Administrators should apply changes through approvals, testing, phased rollout, and rollback, while using the privileged-account recommendations to reduce exposure and improve detection.",
+      "headline": "AI-attack guidance adds a ten-step modernization plan, privileged-account checks, and hybrid cryptography",
+      "overview": "This week’s substantive Zero Trust updates center on AI-enabled attack preparation, active-intrusion recovery, privileged access, and post-quantum readiness. The new Security rapid modernization plan (RaMP) provides a 10-step framework across four phases, while a DART reference covers containment across Microsoft Entra ID, Azure, and Microsoft 365. New hybrid-cryptography guidance is complemented by an update that expands cryptographic-agility planning to AI-assisted cryptanalysis. A smaller setup clarification now makes PowerShell module operations explicitly verify and target PSGallery.",
+      "adminImpact": "Security teams can use RaMP to assign owners and sequence resilience work, use the DART article during active-incident planning, and review privileged identities against the documented recommendations to reduce Global Administrators below five, test break-glass accounts with FIDO2 keys, and enable use alerts. Architects can use the hybrid-cryptography guidance for planning across Azure Front Door, Azure App Service, and Windows, while the cryptographic-agility update supports discovery and prioritization of cryptographic dependencies. For setup operations, verify or register PSGallery, specify it for installation and updates, and confirm installed module versions. No deadline or mandatory migration is stated in the supplied entries.",
       "keyChanges": [
         {
-          "title": "Security RaMP gives AI-attack preparation a phased operating model",
-          "detail": "The new plan organizes 10 steps across four phases, assigns responsibilities to business, security, and technology teams, and emphasizes resilience through critical-system protection, backups, and incident-response capacity. It provides a structure for sequencing modernization work and assigning ownership.",
+          "title": "Security RaMP formalizes AI-attack preparation across four phases",
+          "detail": "The new Security rapid modernization plan organizes 10 steps across four phases, assigns responsibilities to business, security, and technology teams, and incorporates recovery and response priorities such as critical-system protection, backups, and incident-response capacity. It provides a prioritization framework without stating a required configuration or deadline.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-prepare-your-organization-for-ai-enabled-attacks-security-rapid-modernization-plan-ramp-03"
         },
         {
-          "title": "Tactical guidance turns common AI-attack gaps into controlled security changes",
-          "detail": "The new article identifies configuration and process gaps commonly found in compromised environments, links numbered controls to Microsoft Learn setup steps, and emphasizes approvals, testing, phased rollout, and rollback. Administrators can use it to prioritize defenses without a stated deadline or mandatory configuration change.",
-          "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-quickly-put-basic-security-defenses-in-place-against-ai-enabled-attacks-08"
-        },
-        {
-          "title": "Internet-facing application guidance expands reviews from sites to management interfaces",
-          "detail": "The new guide covers websites, APIs, web platforms, public IPs, DNS names, and management interfaces. It focuses on rapid exploitation, default-installation risks, and AI-assisted attack tooling, giving teams numbered controls and incident references for prioritizing protections.",
-          "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-secure-internet-facing-applications-07"
-        },
-        {
-          "title": "DART containment guidance adds a playbook for active cloud intrusions",
-          "detail": "The new article documents Microsoft DART’s approach across Microsoft Entra ID, Azure, and Microsoft 365. It includes scope considerations, evidence-preservation steps, emergency-access guidance, and warnings about disruptive containment actions for administrators handling an active intrusion.",
+          "title": "DART guidance adds an active-intrusion containment and recovery reference",
+          "detail": "The new article documents Microsoft DART’s approach to containing and recovering from AI-enabled intrusions across Microsoft Entra ID, Azure, and Microsoft 365. It covers scoping, evidence preservation, emergency-access considerations, and warnings about disruptive containment actions.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-contain-and-recover-from-an-active-ai-enabled-intrusion-in-microsoft-cloud-01"
         },
         {
-          "title": "High-privilege account guidance targets Global Administrators and break-glass access",
-          "detail": "The new guide covers Global Administrators, emergency access accounts, privileged service accounts, and tenant or billing ownership. Its recommendations include reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use.",
+          "title": "Privileged-account guidance sets concrete reduction and break-glass checks",
+          "detail": "The new guide covers Global Administrators, emergency access accounts, privileged service accounts, and tenant or billing ownership. Its quick wins include reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-secure-high-privilege-accounts-05"
+        },
+        {
+          "title": "Hybrid TLS 1.3 guidance maps post-quantum planning to named Azure services",
+          "detail": "The new article explains hybrid cryptography and hybrid TLS 1.3 key exchange, including negotiation behavior, security rationale, and planning, implementation, and validation guidance for Azure Front Door, Azure App Service, and Windows. It frames the material as post-quantum readiness guidance rather than a required migration.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-18-use-hybrid-cryptography-for-data-in-transit-01"
+        },
+        {
+          "title": "Cryptographic-agility guidance expands its threat context to AI-assisted cryptanalysis",
+          "detail": "The updated article defines cryptographic agility as rapidly and safely changing algorithms, broadens its threat context to include traditional and AI-assisted cryptanalysis, and emphasizes post-quantum cryptography migration as an urgent use of agility. It also strengthens planning guidance for discovering, prioritizing, and updating cryptographic dependencies across security domains.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-15-plan-cryptographic-agility-and-post-quantum-readiness-02"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T14:27:25.076Z",
+      "generatedAt": "2026-12-18T20:27:31.180Z",
       "usage": {
-        "inputTokens": 2711,
-        "outputTokens": 2825,
-        "costUsd": 0.003932
+        "inputTokens": 2995,
+        "outputTokens": 5486,
+        "costUsd": 0.007182
       }
     }
   },
@@ -611,54 +639,54 @@
       }
     },
     "2026-12": {
-      "headline": "New AI-attack guidance maps defenses, modernization, and cloud intrusion recovery",
-      "overview": "December introduced a coordinated Zero Trust guidance set for AI-enabled attacks. It spans a 10-step, four-phase Security rapid modernization plan, tactical controls, app and privileged-identity protection, and Microsoft cloud intrusion recovery. Separate updates refined cryptographic-agility and post-quantum planning, identity-security implementation factors, and the PSGallery installation procedure.",
-      "adminImpact": "Security architects can assign ownership through the Security rapid modernization plan, prioritize reviews of app identities and privileged access, and prepare responders for evidence preservation and emergency-access decisions. Tactical changes should use approvals, testing, phased rollout, and rollback. The supplied guidance states no mandatory deadline or required configuration change.",
+      "headline": "Ten-step AI attack plan and hybrid TLS guidance expand security preparation",
+      "overview": "December added a substantive set of Zero Trust guidance for AI-enabled attacks, spanning a 10-step Security rapid modernization plan, active-intrusion containment and recovery, and concrete privileged-account controls. New hybrid-cryptography guidance covers TLS 1.3 planning across Azure Front Door, Azure App Service, and Windows. Supporting updates broadened cryptographic-agility planning to AI-assisted cryptanalysis, reframed six identity-security practices around implementation context, and made PowerShell repository handling more explicit.",
+      "adminImpact": "Security teams can use the modernization plan to assign owners and sequence resilience work, use the DART reference during active cloud intrusions, and review privileged identities against the documented quick wins. Architects can plan and validate hybrid TLS 1.3 across the named platforms and use the expanded cryptographic-agility guidance to inventory dependencies and prioritize post-quantum readiness. Administrators following the setup guidance should verify or register PSGallery, specify it for module installation and updates, and confirm installed versions. The supplied entries state no deadline or mandatory migration.",
       "keyChanges": [
         {
-          "title": "Security RaMP turns AI-attack preparation into a four-phase ownership plan",
-          "detail": "The new Security rapid modernization plan defines 10 steps across four phases, assigns responsibilities to business, security, and technology teams, and links tactical guidance. Its resilience work includes protecting critical systems, maintaining backups, and building incident-response capacity.",
+          "title": "RaMP turns AI-attack preparation into a four-phase, 10-step program",
+          "detail": "The new Security rapid modernization plan assigns responsibilities across business, security, and technology teams and links recovery work to critical-system protection, backups, and incident-response capacity. Administrators can use it to sequence resilience work and coordinate ownership; no required configuration change or deadline is stated.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-prepare-your-organization-for-ai-enabled-attacks-security-rapid-modernization-plan-ramp-03"
         },
         {
-          "title": "Tactical guidance adds numbered controls and controlled-change procedures",
-          "detail": "The new defenses article identifies configuration and process gaps common in compromised environments, connects them to AI-driven attack speed and scale, and links Microsoft Learn setup steps. It explicitly covers approvals, testing, phased rollout, and rollback.",
+          "title": "DART guidance covers containment and recovery during active cloud intrusions",
+          "detail": "The new reference documents Microsoft DART’s approach across Microsoft Entra ID, Azure, and Microsoft 365. It includes scoping, evidence preservation, emergency-access considerations, and warnings about disruptive containment actions, giving incident responders a concrete reference for active AI-enabled intrusions.",
           "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-quickly-put-basic-security-defenses-in-place-against-ai-enabled-attacks-08"
+          "sourceId": "doc-2026-12-16-contain-and-recover-from-an-active-ai-enabled-intrusion-in-microsoft-cloud-01"
         },
         {
-          "title": "App-identity guidance targets exposed and over-permissioned credentials",
-          "detail": "The new guide covers app registrations, service principals, managed identities, permissions, owners, and credentials. Its controls and quick wins give administrators a basis for reviewing app-identity exposure and reducing risks from exposed secrets or excessive permissions.",
-          "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-secure-app-identities-04"
-        },
-        {
-          "title": "Privileged-account guidance sets concrete Global Admin and break-glass checks",
-          "detail": "The guide addresses Global Administrators, emergency-access accounts, privileged service accounts, and tenant or billing ownership. Its quick wins include reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use.",
+          "title": "Privileged-account guidance adds measurable quick wins for identity administrators",
+          "detail": "The guide recommends reducing Global Administrators below five, testing break-glass accounts with FIDO2 keys, and enabling alerts for their use. It also covers emergency-access accounts, privileged service accounts, and tenant or billing ownership.",
           "product": "Zero Trust",
           "sourceId": "doc-2026-12-16-secure-high-privilege-accounts-05"
         },
         {
-          "title": "DART recovery guidance covers active AI-enabled Microsoft cloud intrusions",
-          "detail": "The new incident-response article documents containment and recovery across Microsoft Entra ID, Azure, and Microsoft 365. It covers scoping, evidence preservation, emergency-access considerations, and the potential disruption caused by containment actions.",
+          "title": "Hybrid TLS 1.3 guidance connects post-quantum planning to named platforms",
+          "detail": "The new article explains hybrid cryptography and hybrid TLS 1.3 key exchange, including negotiation behavior and security rationale, then provides planning, implementation, and validation guidance for Azure Front Door, Azure App Service, and Windows. It states no required migration or deadline.",
           "product": "Zero Trust",
-          "sourceId": "doc-2026-12-16-contain-and-recover-from-an-active-ai-enabled-intrusion-in-microsoft-cloud-01"
+          "sourceId": "doc-2026-12-18-use-hybrid-cryptography-for-data-in-transit-01"
+        },
+        {
+          "title": "PowerShell setup steps now explicitly verify and target PSGallery",
+          "detail": "The updated Get Started procedure verifies or registers PSGallery, specifies that repository for installation and updates, confirms installed module versions, and adds troubleshooting for repository-related module errors. This gives administrators a defined procedure for avoiding failures when multiple repositories are registered.",
+          "product": "Zero Trust",
+          "sourceId": "doc-2026-12-16-get-started-09"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-17T14:27:25.076Z",
+      "generatedAt": "2026-12-18T20:27:31.180Z",
       "usage": {
-        "inputTokens": 3114,
-        "outputTokens": 3747,
-        "costUsd": 0.005119
+        "inputTokens": 3525,
+        "outputTokens": 3844,
+        "costUsd": 0.005318
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-17T14:27:25.076Z",
+  "generatedAt": "2026-12-18T20:27:31.180Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -717,18 +745,24 @@
       "outputTokens": 12480,
       "requests": 6,
       "costUsd": 0.017703
+    },
+    "2026-12-18": {
+      "inputTokens": 7703,
+      "outputTokens": 10211,
+      "requests": 3,
+      "costUsd": 0.013794
     }
   },
   "lastRun": {
-    "inputTokens": 6966,
-    "outputTokens": 7318,
+    "inputTokens": 7703,
+    "outputTokens": 10211,
     "requests": 3,
-    "costUsd": 0.010175
+    "costUsd": 0.013794
   },
   "totalUsage": {
-    "inputTokens": 131607,
-    "outputTokens": 87740,
-    "requests": 45,
-    "costUsd": 0.13161
+    "inputTokens": 139310,
+    "outputTokens": 97951,
+    "requests": 48,
+    "costUsd": 0.145404
   }
 }
