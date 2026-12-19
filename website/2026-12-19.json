@@ -1,0 +1,88 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md b/security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md\nindex c9e9d5f..e383a0c 100644\n--- a/security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md\n+++ b/security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md\n@@ -56,7 +56,7 @@ Use established protocols and platform implementations. Combining two algorithms\n \r\n Different cryptographic operations address different risks. Hybrid key exchange (also called key establishment) is how the two endpoints of a connection agree on the key that encrypts the data they send. That key protects the confidentiality of the data in transit. Using a hybrid key exchange today protects that data against *harvest now, decrypt later* attacks: an attacker who records the traffic can't later recover the key by breaking only the classical algorithm.\r\n \r\n-Hybrid key exchange doesn't modernize certificates, signatures, or encrypted data at rest. Those needs separate migration work.\r\n+Hybrid key exchange doesn't modernize certificates, signatures, or encrypted data at rest. Those need separate migration work.\r\n \r\n Hybrid key exchange requires TLS 1.3, but TLS 1.3 alone doesn't provide it. A connection gets hybrid protection only when both endpoints support the same hybrid group and negotiate it. A TLS 1.3 client that supports only classical groups still connects, with classical key exchange. Hybrid groups are TLS *supported groups*, not cipher suites, so cipher-suite settings don't enable, disable, or prioritize them.\r\n \r\n",
+      "baseCommitSha": "bb1506eff62da3c74d6c978f7504e0f3efac8abb",
+      "commitSha": "0f28f4c1aba08970ff3002663853965eb5525883",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 22:15:18 +0000",
+      "githubUrl": "https://github.com/merill/security-docs-mirror/blob/main/security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/security/saf/foundations/hybrid-cryptography-data-in-transit",
+      "eventId": "security-docs:0f28f4c1aba08970ff3002663853965eb5525883:modified:security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md",
+      "firstSeenAt": "2026-12-19T02:28:47.721Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Clarified wording on hybrid key exchange migration",
+        "summary": "The documentation now says that modernizing certificates, signatures, and encrypted data at rest requires separate migration work.",
+        "adminImpact": "No administrator action is required based on this wording update.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "security-docs/saf/foundations/tls-1-3.md",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10,
+      "changes": 20,
+      "patch": "diff --git a/security-docs/saf/foundations/tls-1-3.md b/security-docs/saf/foundations/tls-1-3.md\nindex ea6c741..af64301 100644\n--- a/security-docs/saf/foundations/tls-1-3.md\n+++ b/security-docs/saf/foundations/tls-1-3.md\n@@ -1,5 +1,5 @@\n ---\n-title: Implement TLS 1.3 with Hybrid Post-Quantum Key Exchange | Microsoft Learn\n+title: Implement TLS 1.3 with hybrid post-quantum key exchange | Microsoft Learn\n description: Why TLS 1.3 is the foundation for hybrid PQC, how to enable it on Windows and Azure, and what to plan for.\n canonicalUrl: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3\n platformId: 790d85ef-e1ba-b0da-f3ae-bb8ba61904ba\n@@ -31,10 +31,8 @@ source_path: security-docs/saf/foundations/tls-1-3.md\n github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/foundations/tls-1-3.md\n ---\n \n-# Implement TLS 1.3 with Hybrid Post-Quantum Key Exchange\n+# Implement TLS 1.3 with hybrid post-quantum key exchange\n \n-Why TLS 1.3 is the foundation for hybrid PQC, how to enable it on Windows and Azure, and what to plan for\r\n-\r\n **Applies to:** Windows 11 · Windows Server 2025 · Azure Front Door · Azure App Service · Azure Functions\r\n \r\n Transport Layer Security (TLS) 1.3 is the first step in protecting data in transit against attacks on current cryptography by AI or quantum computing. This article explains what Microsoft documents today about implementing TLS 1.3, why it enables hybrid post-quantum cryptography (PQC), which impacts to plan for, and which Microsoft products support it.\r\n@@ -122,12 +120,14 @@ To enable hybrid key exchange:\n \r\n ```powershell\r\n # Place the hybrid group first in the preferred list\r\n-Enable-TlsEccCurve -Name \"X25519_MLKEM768\" -Position 0\r\n+Enable-TlsEccCurve -Name \"x25519_mlkem768\" -Position 0\r\n # Review the configured order\r\n Get-TlsEccCurve\r\n ```\r\n \r\n-Important: Group Policy overrides the PowerShell setting. Don't mix both methods on the same machine. If the group order changes after you run the cmdlet, Group Policy is probably overriding it. Always set the hybrid group at position 0, otherwise the machine might not negotiate it.\r\n+Important\r\n+\r\n+Group Policy overrides the PowerShell setting. Don't mix both methods on the same machine. If the group order changes after you run the cmdlet, Group Policy is probably overriding it. Always set the hybrid group at position 0, otherwise the machine might not negotiate it.\r\n \r\n Note\r\n \r\n@@ -215,9 +215,9 @@ The following products document support for TLS 1.3 hybrid key exchange as of th\n \r\n | Product | What is supported | Default | Documentation |\r\n | --- | --- | --- | --- |\r\n-| **Windows 11** (24H2, 25H2, 26H1) | Hybrid groups X25519MLKEM768, SecP256r1MLKEM768, and SecP384r1MLKEM1024 in Schannel. Pure ML-KEM and ML-DSA authentication are available in later updates. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)**Windows, TLS 1.3 and post-quantum crypto FAQ**https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/windows-tls-1-3-and-post-quantum-crypto-faq/4556389 |\r\n-| **Windows Server 2025** | Same hybrid groups in Schannel for TLS 1.3 server and client roles, with the required cumulative update. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)**Preparing for a post-quantum future with TLS in Windows**https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619 |\r\n-| **Azure Front Door** (Standard and Premium) | Hybrid key exchange on the client-to-edge connection, with classical fallback and a configurable key exchange policy. | On by default. No action required. | [TLS key exchange policy in Azure Front Door](/en-us/azure/frontdoor/tls-key-exchange-policy)[Configure an Azure Front Door TLS policy](/en-us/azure/frontdoor/tls-policy)**Azure Front Door now supports post-quantum resilient hybrid TLS 1.3**https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/azure-front-door-now-supports-post-quantum-resilient-hybrid-tls-1-3/4571081 |\r\n-| **Azure App Service** and **Azure Functions** (public Azure) | X25519MLKEM768 on inbound TLS 1.3 connections to apps on App Service infrastructure. Azure Functions on Container Apps is excluded. | Platform managed and rolling out. No customer setting. | **Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography**https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html |\r\n+| **Windows 11** (24H2, 25H2, 26H1) | Hybrid groups X25519MLKEM768, SecP256r1MLKEM768, and SecP384r1MLKEM1024 in Schannel. Pure ML-KEM and ML-DSA authentication are available in later updates. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)[Windows, TLS 1.3 and post-quantum crypto FAQ](https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/windows-tls-1-3-and-post-quantum-crypto-faq/4556389) |\r\n+| **Windows Server 2025** | Same hybrid groups in Schannel for TLS 1.3 server and client roles, with the required cumulative update. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)[Preparing for a post-quantum future with TLS in Windows](https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619) |\r\n+| **Azure Front Door** (Standard and Premium) | Hybrid key exchange on the client-to-edge connection, with classical fallback and a configurable key exchange policy. | On by default. No action required. | [TLS key exchange policy in Azure Front Door](/en-us/azure/frontdoor/tls-key-exchange-policy)[Configure an Azure Front Door TLS policy](/en-us/azure/frontdoor/tls-policy)[Azure Front Door now supports post-quantum resilient hybrid TLS 1.3](https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/azure-front-door-now-supports-post-quantum-resilient-hybrid-tls-1-3/4571081) |\r\n+| **Azure App Service** and **Azure Functions** (public Azure) | X25519MLKEM768 on inbound TLS 1.3 connections to apps on App Service infrastructure. Azure Functions on Container Apps is excluded. | Platform managed and rolling out. No customer setting. | [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html) |\r\n \r\n Microsoft 365 services aren't listed because service-level details for hybrid post-quantum TLS haven't been published yet. Check the Microsoft 365 documentation for updates.\n\\ No newline at end of file\n",
+      "baseCommitSha": "bb1506eff62da3c74d6c978f7504e0f3efac8abb",
+      "commitSha": "0f28f4c1aba08970ff3002663853965eb5525883",
+      "commitMessage": "Mirror Learn: 2 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 22:15:18 +0000",
+      "githubUrl": "https://github.com/merill/security-docs-mirror/blob/main/security-docs/saf/foundations/tls-1-3.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3",
+      "eventId": "security-docs:0f28f4c1aba08970ff3002663853965eb5525883:modified:security-docs/saf/foundations/tls-1-3.md",
+      "firstSeenAt": "2026-12-19T02:28:47.730Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "TLS 1.3 guidance updates command example and formatting",
+        "summary": "The page normalizes the hybrid group name in the PowerShell example to `x25519_mlkem768`, changes title capitalization, and reformats the Important callout and platform-support table.",
+        "adminImpact": "Administrators using the guidance should reference the updated command spelling and warning presentation; no required configuration change is stated.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 2,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 2 updated, and 0 removed Microsoft security guidance documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft security guidance",
+        "summary": "The documentation now says that modernizing certificates, signatures, and encrypted data at rest requires separate migration work. The page normalizes the hybrid group name in the PowerShell example to `x25519_mlkem768`, changes title capitalization, and reformats the Important callout and platform-support table.",
+        "sourceFiles": [
+          "security-docs/saf/foundations/hybrid-cryptography-data-in-transit.md",
+          "security-docs/saf/foundations/tls-1-3.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft security guidance",
+        "detail": "The documentation now says that modernizing certificates, signatures, and encrypted data at rest requires separate migration work. The page normalizes the hybrid group name in the PowerShell example to `x25519_mlkem768`, changes title capitalization, and reformats the Important callout and platform-support table."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
